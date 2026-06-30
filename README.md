@@ -1,4 +1,4 @@
-# 📊 Loan Data Pipeline (Bronze → Silver → Gold)
+#  Loan Data Pipeline (Bronze → Silver → Gold)
 
 An end-to-end Data Engineering project built using Python, SQL, MariaDB, Docker, and the Medallion Architecture.
 
