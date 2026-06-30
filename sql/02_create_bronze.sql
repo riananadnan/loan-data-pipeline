@@ -1,0 +1,27 @@
+DROP TABLE IF EXISTS bronze_loans;
+CREATE TABLE bronze_loans (
+    id BIGINT,
+    member_id BIGINT,
+    loan_amnt DECIMAL(10, 2),
+    funded_amnt DECIMAL(10, 2),
+    funded_amnt_inv DECIMAL(10, 2),
+    term VARCHAR(20),
+    int_rate VARCHAR(20),
+    installment DECIMAL(10, 2),
+    grade CHAR(1),
+    sub_grade VARCHAR(5),
+    emp_title VARCHAR(150),
+    emp_length VARCHAR(30),
+    home_ownership VARCHAR(30),
+    annual_inc DECIMAL(12, 2),
+    verification_status VARCHAR(30),
+    issue_d VARCHAR(20),
+    loan_status VARCHAR(50),
+    purpose VARCHAR(50),
+    title VARCHAR(100),
+    zip_code VARCHAR(10),
+    addr_state CHAR(2),
+    dti DECIMAL(8, 2),
+    revol_util VARCHAR(20),
+    total_acc INT
+);
